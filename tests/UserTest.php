@@ -91,10 +91,4 @@ class UserTest extends TestCase
 
         new User('John', 'a@b.com', 200);
     }
-
-        #[Test]
-    public function shouldFailIntentionally(): void
-    {
-        $this->assertSame(2, 1);
-    }
 }
